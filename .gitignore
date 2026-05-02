@@ -1,0 +1,12 @@
+```
+# Compressed files
+*.zip
+
+# Dependencies
+__pycache__/
+
+# Environment
+.env
+.env.local
+*.env.*
+```
